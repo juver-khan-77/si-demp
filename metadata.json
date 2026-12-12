@@ -1,0 +1,6 @@
+{
+  "name": "Signova — SignBridge Voice Assistant",
+  "description": "Voice-first SignBridge AI guide with a reactive neon-green resonance orb, live sign history extraction, and light-speed voice conversation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

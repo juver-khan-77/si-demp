@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: "Orbitron", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    background-color: #050608;
+    color: #ffffff;
+    margin: 0;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.font-signova {
+  font-family: "Press Start 2P", monospace;
+}
